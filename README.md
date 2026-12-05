@@ -1,5 +1,11 @@
 # Sum up 5 December's world news in one image
 
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/breaky443-sudo/news-image-20261205-makefun/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/breaky443-sudo/news-image-20261205-makefun/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+
+Bounty: https://make.fun/bounty/news-image-20261205
+
 Entry for make.fun `news-image-20261205`: a program that writes one image
 of the day's news to `/output/entry.png`.
 
